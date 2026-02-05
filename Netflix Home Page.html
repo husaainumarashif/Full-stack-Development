@@ -1,0 +1,178 @@
+<html>
+<head>
+   
+    <title>Netflix India - Watch TV Shows Online</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        
+        body, html {
+            height: 100%;
+            width: 100%;
+            background-color: #000;
+            color: #fff;
+            overflow: hidden; 
+        }
+
+        
+        .page-wrapper {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            
+            
+            background: 
+                linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.9) 100%),
+                linear-gradient(to right, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.9) 100%),
+                url('netflix image.jpg') no-repeat center center;
+            
+            
+            background-size: cover; 
+            display: flex;
+            flex-direction: column;
+        }
+
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 50px;
+            max-width: 1300px;
+            width: 100%;
+            margin: 0 auto;
+            z-index: 10;
+        }
+
+        
+        .logo img { 
+            width: 150px; 
+        }
+
+        .nav-items { display: flex; gap: 12px; }
+
+        .lang-picker {
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            border: 1px solid #555;
+            padding: 6px 14px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .sign-in-btn {
+            background-color: #e50914;
+            color: white;
+            padding: 7px 17px;
+            font-weight: 600;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+        }
+
+        
+        .content-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center; 
+            align-items: center;     
+            text-align: center;
+            padding: 0 20px;
+            z-index: 5;
+        }
+
+        .content-container h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 0.8rem;
+            max-width: 800px;
+            line-height: 1.1;
+            
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .content-container h2 {
+            font-size: 1.6rem; 
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+        }
+
+        .content-container p {
+            font-size: 1.25rem; 
+            margin-bottom: 25px;
+        }
+
+        
+        .cta-form {
+            display: flex;
+            width: 100%;
+            max-width: 710px;
+            height: 70px;
+        }
+
+        .cta-form input {
+            flex: 1;
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid #8c8c8c;
+            border-radius: 2px 0 0 2px;
+            color: white;
+            padding: 10px 15px;
+            font-size: 1.1rem;
+            outline: none;
+        }
+
+        .cta-form input:focus { border-color: #fff; }
+
+        .cta-form button {
+            background-color: #e50914;
+            color: white;
+            border: none;
+            padding: 0 35px;
+            font-size: 1.8rem; 
+            font-weight: 500;
+            border-radius: 0 2px 2px 0;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+        }
+
+        .cta-form button:hover { background-color: #f40612; }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <header>
+            <div class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix Logo">
+            </div>
+            <div class="nav-items">
+                <select class="lang-picker">
+                    <option>English</option>
+                    <option>हिन्दी</option>
+                </select>
+                <button class="sign-in-btn">Sign In</button>
+            </div>
+        </header>
+
+        <main class="content-container">
+            <h1>Unlimited movies, TV shows, and more.</h1>
+            <h2>Starts at ₹149. Cancel at any time.</h2>
+            <p>Ready to watch? Enter your email to create or restart your membership.</p>
+            
+            <form class="cta-form" onsubmit="event.preventDefault(); alert('Redirecting...');">
+                <input type="email" placeholder="Email address" required>
+                <button type="submit">Get Started ></button>
+            </form>
+        </main>
+    </div>
+
+</body>
+</html>

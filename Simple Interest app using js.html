@@ -1,0 +1,188 @@
+<html>
+
+<head>
+    <title>Simple Interest Project</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #0d0d0d;
+            font-family: Arial, sans-serif;
+            color: #fff;
+        }
+
+        .card {
+            background: #1a0000;
+            padding: 30px 50px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px #ff3333;
+            text-align: center;
+            min-width: 350px;
+        }
+
+        h1 {
+            color: #ff4d4d;
+            margin-bottom: 25px;
+            text-shadow: 0 0 10px #ff4d4d;
+        }
+
+        .result {
+            color: #ffcccb;
+            font-size: 18px;
+            margin: 8px 0;
+        }
+
+        .final {
+            color: #ff1a1a;
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 20px;
+            text-shadow: 0 0 10px #ff1a1a;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <h1>Simple Interest Calculator</h1>
+        <div id="output"></div>
+    </div>
+
+    <script>
+        let principal = Number(prompt("Enter Principal Amount"));
+        let rate = Number(prompt("Enter Rate of Interest"));
+        let time = Number(prompt("Enter Time (in years)"));
+
+        function showDetails(p, r, t) {
+            document.getElementById("output").innerHTML +=
+                "<div class='result'>Principal Amount : " + p + "</div>" +
+                "<div class='result'>Rate of Interest : " + r + "%</div>" +
+                "<div class='result'>Time Period : " + t + " years</div>";
+        }
+
+        function calculateSI(p, r, t) {
+            return (p * r * t) / 100;
+        }
+
+        let displaySI = (si) => {
+            document.getElementById("output").innerHTML +=
+                "<div class='final'>Simple Interest is : " + si + "</div>";
+        };
+
+        showDetails(principal, rate, time);
+        let simpleInterest = calculateSI(principal, rate, time);
+        displaySI(simpleInterest);
+    </script>
+
+</body>
+</html>
+
+
+
+
+<!-- <html>
+
+<head>
+
+    <title>Simple Interest Project</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #111;
+            font-family: Arial, sans-serif;
+            color: #fff;
+        }
+
+        .card {
+            background: #1b1b1b;
+            padding: 30px 50px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px #00ffcc;
+            text-align: center;
+            min-width: 350px;
+        }
+
+        h1 {
+            color: #00ffcc;
+            margin-bottom: 25px;
+            text-shadow: 0 0 10px #00ffcc;
+        }
+
+        .result {
+            color: #ffd700;
+            font-size: 18px;
+            margin: 8px 0;
+        }
+
+        .final {
+            color: #00ff00;
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 20px;
+            text-shadow: 0 0 10px #00ff00;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <h1>Simple Interest Calculator</h1>
+
+        <div id="output"></div>
+    </div>
+
+    <script>
+        let principal = Number(prompt("Enter Principal Amount"));
+        let rate      = Number(prompt("Enter Rate of Interest"));
+        let time      = Number(prompt("Enter Time (in years)"));
+
+        function showDetails(p, r, t) {
+            document.getElementById("output").innerHTML +=
+                "<div class='result'>Principal Amount : " + p + "</div>" +
+                "<div class='result'>Rate of Interest : " + r + "%</div>" +
+                "<div class='result'>Time Period : " + t + " years</div>";
+        }
+
+        function calculateSI(p, r, t) {
+            return (p * r * t) / 100;
+        }
+
+        let displaySI = (si) => {
+            document.getElementById("output").innerHTML +=
+                "<div class='final'>Simple Interest is : " + si + "</div>";
+        };
+
+        showDetails(principal, rate, time);
+
+        let simpleInterest = calculateSI(principal, rate, time);
+
+        displaySI(simpleInterest);
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+ -->

@@ -1,0 +1,98 @@
+<html>
+<head>
+    <title>AUERP|Faculty|Stuff|login</title>
+    <link rel="icon" href="./Alliance_University_Icon.svg.png">
+<style>
+    /* Removed the logo img style since the logo is being removed */
+    
+    fieldset{
+        width: 300px;
+        /* Changed margin to center the box automatically */
+        margin: 0 auto; 
+        background-color: #f9f7f7;
+        border-radius: 5px;
+    }
+    .input-field {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box; /* Ensures padding doesn't push width wider than others */
+    }
+    input{
+        width: 100%;
+        border: 2px solid #ccc;
+        border-radius: 4px;
+        background-color: white;
+    }
+    h5{
+        color: #3c8dbc ;
+    }
+    button{
+        height: 40px;
+        width: 100px;
+        margin-left: 190px;
+        background-color: #3c8dbc;
+        color: white;
+    }
+    body{
+        background: url(https://portal.alliance.edu.in/auerp/images/AdminLogin/2.jpg);
+        background-size: cover;
+        text-align: center;
+        /* Added Flexbox to body to ensure vertical and horizontal centering */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100vh;
+        margin: 0;
+    }
+    .capt{
+        /* Adjusted to match input width and reduce height */
+        width: 100%;
+        height: 45px; 
+        margin-bottom: 9px;
+        overflow: hidden;
+        border: 2px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+    }
+    .capt img {
+        width: 100%;
+        height: 100%;
+        object-fit: fill;
+    }
+    button:hover{
+        background-color: #2e6da4;
+    }
+    form{
+        margin-left: 4px;
+    }
+    #fot{
+        color: lightgray;
+    }
+    p{
+        margin-left: -180px;
+    }
+</style>
+
+</head>
+<body>
+    <fieldset>
+        <form>
+            <h5> Welcome to AUERP</h5>
+            <h4><b>Faculty | Staff Login</b></h4>
+            <input class="input-field" type="text" placeholder="Username" required><br><br>
+            <input class="input-field" type="password" placeholder="Password" required><br><br>
+            <div class="capt">
+                <img src="https://portal.alliance.edu.in/auerp/Captcha.jpg?time=1768380191124">
+            </div>
+            <input class="input-field" type="text" placeholder="Type the text above" required><br><br>
+            <button > <a href="https://www.linkedin.com/in/bhuvan-b-krishna-13266326a/" target="_blank">Login</button></a>
+            <p>
+                <a href="https://portal.alliance.edu.in/auerp/AdminForgotPasswordServlet" target="_blank">Forgot Password</a>
+            </p>
+        </form>
+    </fieldset><br>
+    
+    <a id="fot" href="https://www.alliance.edu.in/">Copyright © 2026 Alliance University</a>
+    <p id="fot" style="margin-left: 0;">All rights reserved.</p>
+</body>
+</html>

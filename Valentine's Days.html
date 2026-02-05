@@ -1,0 +1,174 @@
+ <html>
+<head>
+
+<title>Valentine Love Magic</title>
+
+<style>
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#ff4d6d,#ff8fab,#ffc2d1);
+    overflow: hidden;
+}
+
+.card{
+    width: 400px;
+    padding: 30px;
+    text-align: center;
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(14px);
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+h1{
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+p{
+    color: #fff;
+    font-size: 14px;
+}
+
+input{
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+button{
+    padding: 12px 32px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4d6d;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #e63950;
+}
+
+.result{
+    margin-top: 18px;
+    min-height: 90px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.bar{
+    width: 100%;
+    height: 16px;
+    background: rgba(255,255,255,0.35);
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.fill{
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg,#ff4d6d,#ff006e);
+    transition: width 0.8s ease;
+}
+
+.surprise{
+    display: none;
+    margin-top: 14px;
+    color: #fff;
+    font-size: 15px;
+    font-style: italic;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>💘 Valentine Love Magic</h1>
+    <p>Enter your name to reveal the magic</p>
+
+    <input type="text" id="name" placeholder="Your name">
+
+    <button onclick="showLove()">Reveal Magic ✨</button>
+
+    <div class="result" id="result"></div>
+
+    <div class="bar">
+        <div class="fill" id="fill"></div>
+    </div>
+
+    <div class="surprise" id="surprise">
+        🌹 Somewhere, someone smiles without knowing why… it's you
+    </div>
+</div>
+
+<script>
+function showLove(){
+    const name = document.getElementById("name").value.trim();
+    const result = document.getElementById("result");
+    const fill = document.getElementById("fill");
+    const surprise = document.getElementById("surprise");
+
+    if(name === ""){
+        result.innerHTML = "💌 Please enter your name to unlock the magic";
+        fill.style.width = "0%";
+        surprise.style.display = "none";
+        return;
+    }
+
+    const love = (name.length * 9) % 30 + 70;
+
+    const messages = [
+        "✨ Your name carries a quiet kind of magic.",
+        "💖 Some names feel like a warm hug — yours is one of them.",
+        "🌷 Love isn't loud, it softly lives in names like yours.",
+        "💫 Every love story begins with a beautiful name.",
+        "💞 If hearts had a favorite sound, it would be your name."
+    ];
+
+    const randomMsg = messages[Math.floor(Math.random() * messages.length)];
+
+    result.innerHTML = `
+        Hello ${name} ❤️<br>
+        ${randomMsg}<br>
+        Love Energy: ${love}%
+    `;
+
+    fill.style.width = love + "%";
+    surprise.style.display = "block";
+}
+</script>
+
+</body>
+</html> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ -->

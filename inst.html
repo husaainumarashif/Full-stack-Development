@@ -1,0 +1,123 @@
+<html>
+<head>
+    <title>Instagram Login</title>
+    <style>
+        
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        
+        .main-container {
+            display: flex;
+            align-items: center;
+            gap: 60px; 
+        }
+
+        
+        .left-side {
+            max-width: 450px;
+        }
+
+        .left-side img {
+            width: 100px;
+            margin-bottom: 20px;
+        }
+
+        .left-side h1 {
+            font-size: 36px;
+            line-height: 1.2;
+        }
+
+        
+        .color-text {
+            background: linear-gradient(to right, #f9ce34, #ee2a7b, #6228d7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        
+        .login-box {
+            width: 350px;
+            padding: 40px;
+            border: 1px solid #dbdbdb;
+            text-align: center;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #dbdbdb;
+            background: #fafafa;
+            border-radius: 5px;
+            box-sizing: border-box; 
+        }
+
+        .blue-button {
+            width: 100%;
+            padding: 12px;
+            background-color: #0095f6;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        .outline-button {
+            width: 100%;
+            padding: 12px;
+            background: white;
+            color: #0095f6;
+            border: 1px solid #0095f6;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .footer-text {
+            color: #737373;
+            font-size: 14px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+
+        <div class="left-side">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png">
+            <h1>See everyday moments from your <br> 
+                <span class="color-text">close friends.</span>
+            </h1>
+        </div>
+
+        <div class="login-box">
+            <h2>Log into Instagram</h2>
+            
+            <input type="text" placeholder="Username or email">
+            <input type="password" placeholder="Password">
+            
+            <button class="blue-button">Log in</button>
+            
+            <p style="color: #00376b; font-size: 13px; cursor: pointer;">Forgot password?</p>
+            
+            <button class="outline-button">Create new account</button>
+            <p class="footer-text">© Meta</p>
+            
+            
+        </div>
+
+    </div>
+
+</body>
+</html>

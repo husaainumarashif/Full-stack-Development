@@ -1,0 +1,141 @@
+<html>
+<head>
+    
+    <title>Calculator & Marriage Eligibility</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        h1 {
+            margin-bottom: 15px;
+            font-size: 24px;
+            text-align: center;
+        }
+
+        .container {
+            margin-bottom: 50px;
+            display: flex;
+            flex-direction: column; 
+            align-items: center;
+        }
+
+        input, select, button {
+            width: 280px;         
+            height: 45px;        
+            margin-bottom: 10px; 
+            padding: 0 15px;     
+            font-size: 16px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            outline: none;
+            display: block;      
+        }
+
+        input:focus, select:focus {
+            border-color: #4CAF50;
+        }
+
+        button {
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        p {
+            font-weight: bold;
+            font-size: 18px;
+            margin-top: 5px;
+            color: #2e7d32;
+            min-height: 24px; 
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Calculator</h1>
+        <input type="number" id="num1" placeholder="Enter first number">
+        <input type="number" id="num2" placeholder="Enter second number">
+        <select id="operator">
+            <option value="" disabled selected>Select Operator</option>
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+            <option value="%">%</option>
+        </select>
+        <button onclick="calculate()">Calculate</button>
+        <p id="calcResult"></p>
+    </div>
+
+    <div class="container">
+        <h1>Marriage Eligibility</h1>
+        <input type="number" id="age" placeholder="Enter your age">
+        <select id="gender">
+            <option value="" disabled selected>Select Gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+        <button onclick="checkMarriage()">Check Eligibility</button>
+        <p id="marriageResult"></p>
+    </div>
+
+    <script>
+        const calculator = (a, b, operator) => {
+            switch(operator){
+                case '+': return a + b;
+                case '-': return a - b;
+                case '*': return a * b;
+                case '/': return b !== 0 ? (a / b).toFixed(2) : "Cannot divide by zero";
+                case '%': return a % b;
+                default: return "Select an operator";
+            }
+        }
+
+        const calculate = () => {
+            let a = Number(document.getElementById('num1').value);
+            let b = Number(document.getElementById('num2').value);
+            let op = document.getElementById('operator').value;
+            document.getElementById('calcResult').innerText = "Result: " + calculator(a, b, op);
+        }
+
+        const isEligibleForMarriage = (age, gender) => {
+            if(!gender) return "Please select gender";
+            if(gender === 'male'){
+                return age >= 21 ? "✅ Eligible for marriage" : " Not eligible yet (Min 21)";
+            } else if(gender === 'female'){
+                return age >= 18 ? "✅ Eligible for marriage" : " Not eligible yet (Min 18)";
+            }
+        }
+
+        const checkMarriage = () => {
+            let age = Number(document.getElementById('age').value);
+            let gender = document.getElementById('gender').value;
+            document.getElementById('marriageResult').innerText = isEligibleForMarriage(age, gender);
+        }
+    </script>
+
+</body>
+</html>

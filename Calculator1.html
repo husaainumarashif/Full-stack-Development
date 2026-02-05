@@ -1,0 +1,77 @@
+<html>
+<head>
+    <title>Easy Calculator</title>
+    <style>
+    
+        body { display: flex; justify-content: center; background: #e0e0e0; font-family: sans-serif; }
+
+        .calculator { background: #444; padding: 20px; border-radius: 10px; margin-top: 50px; }
+
+        
+        #display { width: 100%; height: 50px; font-size: 25px; margin-bottom: 10px; }
+
+        
+        .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+
+        button { padding: 20px; font-size: 20px; cursor: pointer; border: none; border-radius: 5px; color: white; }
+
+
+        .pink { background: #ff6b6b; }    
+        .purple { background: #9b59b6; }  
+        .yellow { background: #f1c40f; color: black; } 
+        .teal { background: #1abc9c; }    
+
+        
+        .wide { grid-column: span 2; }
+        .tall { grid-row: span 2; }
+    </style>
+</head>
+<body>
+
+    <div class="calculator">
+        <input type="text" id="display">
+        
+        <div class="grid">
+            <button class="pink" onclick="clearMe()">C</button>
+            <button class="purple" onclick="add('/')">/</button>
+            <button class="purple" onclick="add('*')">x</button>
+            <button class="purple" onclick="add('-')">-</button>
+
+            <button class="yellow" onclick="add('7')">7</button>
+            <button class="yellow" onclick="add('8')">8</button>
+            <button class="yellow" onclick="add('9')">9</button>
+            <button class="purple" onclick="add('+')">+</button>
+
+            <button class="yellow" onclick="add('4')">4</button>
+            <button class="yellow" onclick="add('5')">5</button>
+            <button class="yellow" onclick="add('6')">6</button>
+            
+            <button class="teal tall" onclick="result()">=</button>
+
+            <button class="yellow" onclick="add('1')">1</button>
+            <button class="yellow" onclick="add('2')">2</button>
+            <button class="yellow" onclick="add('3')">3</button>
+
+            <button class="yellow wide" onclick="add('0')">0</button>
+            <button class="yellow" onclick="add('.')">.</button>
+        </div>
+    </div>
+
+    <script>
+        
+        function add(n) {
+            document.getElementById('display').value += n;
+        }
+
+        function clearMe() {
+            document.getElementById('display').value = "";
+        }
+
+        function result() {
+            var x = document.getElementById('display').value;
+            document.getElementById('display').value = eval(x);
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,298 @@
+ <!-- <html>
+<head>
+    <title>Official Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            font-family: sans-serif;
+            margin: 0;
+        }
+
+        .login-box {
+            background: white;
+            padding: 30px;
+            width: 320px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        h2 { text-align: center; margin-top: 0; }
+
+        label { display: block; margin: 10px 0 5px; font-size: 14px; }
+
+        .input-group { position: relative; }
+
+        input[type="text"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .eye {
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            cursor: pointer;
+            color: #777;
+        }
+
+        .options {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            margin: 15px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover { background: #0056b3; }
+
+        #msg { text-align: center; font-size: 13px; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="login-box">
+    <h2>Sign In</h2>
+
+    <label>Username</label>
+    <input type="text" id="user" placeholder="Enter username">
+
+    <label>Password</label>
+    <div class="input-group">
+        <input type="password" id="pass" placeholder="Enter password">
+        <i class="fa-solid fa-eye eye" id="eyeIcon" onclick="toggle()"></i>
+    </div>
+
+    <div class="options">
+        <label><input type="checkbox"> Remember me</label>
+        <a href="#" style="text-decoration:none; color:#007bff;">Forgot password?</a>
+    </div>
+
+    <button onclick="login()">Login</button>
+    <p id="msg"></p>
+</div>
+
+<script>
+    
+    function toggle() {
+        let p = document.getElementById("pass");
+        let i = document.getElementById("eyeIcon");
+        
+        if (p.type === "password") {
+            p.type = "text";
+            i.className = "fa-solid fa-eye-slash eye";
+        } else {
+            p.type = "password";
+            i.className = "fa-solid fa-eye eye";
+        }
+    }
+
+    
+    function login() {
+        let u = document.getElementById("user").value;
+        let p = document.getElementById("pass").value;
+        let m = document.getElementById("msg");
+
+        if (u === "" || p === "") {
+            m.innerHTML = "Fill all fields";
+            m.style.color = "red";
+        } else if (u === "admin" && p === "1234") {
+            m.innerHTML = "Success!";
+            m.style.color = "green";
+        } else {
+            m.innerHTML = "Wrong username or password";
+            m.style.color = "red";
+        }
+    }
+</script>
+
+</body>
+</html>  -->
+
+
+
+
+
+
+
+
+
+
+<html>
+<head>
+    
+    <title>Secure Access</title>
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+            font-family: 'Segoe UI', sans-serif;
+            margin:0;
+        }
+
+        .card{
+            width:360px;
+            padding:35px;
+            border-radius:18px;
+            background: rgba(255,255,255,0.12);
+            backdrop-filter: blur(15px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            color:#fff;
+        }
+
+        .card h1{
+            text-align:center;
+            margin-bottom:25px;
+            font-size:26px;
+            letter-spacing:1px;
+        }
+
+        .field{
+            position:relative;
+            margin-bottom:20px;
+        }
+
+        .field input{
+            width:100%;
+            padding:12px 40px 12px 12px;
+            background: transparent;
+            border:1px solid rgba(255,255,255,0.4);
+            border-radius:8px;
+            color:#fff;
+            font-size:14px;
+        }
+
+        .field input::placeholder{
+            color:#ccc;
+        }
+
+        .field i{
+            position:absolute;
+            right:12px;
+            top:12px;
+            cursor:pointer;
+            color:#bbb;
+        }
+
+        .actions{
+            display:flex;
+            justify-content:space-between;
+            font-size:13px;
+            margin-bottom:20px;
+        }
+
+        .actions a{
+            color:#00eaff;
+            text-decoration:none;
+        }
+
+        .btn{
+            width:100%;
+            padding:12px;
+            border:none;
+            border-radius:25px;
+            background: linear-gradient(135deg,#00eaff,#00ff88);
+            color:#000;
+            font-weight:600;
+            font-size:15px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            transform: translateY(-2px);
+            box-shadow:0 0 15px #00ffcc;
+        }
+
+        #status{
+            text-align:center;
+            margin-top:15px;
+            font-size:14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1><i class="fa-solid fa-lock"></i> Secure Login</h1>
+
+    <div class="field">
+        <input type="text" id="user" placeholder="User ID">
+        <i class="fa-solid fa-user"></i>
+    </div>
+
+    <div class="field">
+        <input type="password" id="pass" placeholder="Access Key">
+        <i class="fa-solid fa-eye" id="eye" onclick="showHide()"></i>
+    </div>
+
+    <div class="actions">
+        <label><input type="checkbox"> Keep signed in</label>
+        <a href="#">Need help?</a>
+    </div>
+
+    <button class="btn" onclick="checkLogin()">Enter</button>
+
+    <div id="status"></div>
+</div>
+
+<script>
+    function showHide(){
+        let p = document.getElementById("pass");
+        let e = document.getElementById("eye");
+
+        if(p.type === "password"){
+            p.type = "text";
+            e.className = "fa-solid fa-eye-slash";
+        }else{
+            p.type = "password";
+            e.className = "fa-solid fa-eye";
+        }
+    }
+
+    function checkLogin(){
+        let u = document.getElementById("user").value.trim();
+        let p = document.getElementById("pass").value.trim();
+        let s = document.getElementById("status");
+
+        if(u === "" || p === ""){
+            s.innerHTML = "⚠️ Credentials missing";
+            s.style.color = "#ffb703";
+        }
+        else if(u === "root" && p === "secure"){
+            s.innerHTML = "✅ Access Granted";
+            s.style.color = "#00ff88";
+        }
+        else{
+            s.innerHTML = "❌ Authentication Failed";
+            s.style.color = "#ff4d6d";
+        }
+    }
+</script>
+
+</body>
+</html>

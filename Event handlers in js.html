@@ -1,0 +1,71 @@
+<!-- <html>
+    <head>
+        <title>Event handlers in js</title>
+    </head>
+    <body>
+        
+        <h1>Event handlers in js</h1>
+        <label >username:</label>
+        <input type="text" id="username"> <br> <br>
+         <label >password:</label>
+         <input type="password" id="password"> <br> <br>
+         <button onclick="Event()">Login</button>
+         <p id="result"></p>
+
+        
+        <script>
+            function Event(){
+                // alert("Hello Ashif");
+                var username = document.getElementById("username").value;
+                 var password = document.getElementById("password").value;
+
+                 if(username == "Ashif && password == "888"){
+                 document.getElementById("result").innerHTML = "Login succesfully";
+                //  document.writeln("Login succesfully");
+
+                 }else{
+                    //  document.writeln("Login failed");
+                    document.getElementById("result").innerHTML = "Login failed";
+                 }
+
+            }
+
+
+
+        </script>
+    </body>
+</html> -->
+
+
+
+
+
+
+<html>
+    <head>
+        <title>Event handlers in js</title>
+    </head>
+    <body>
+        
+        <h1>Event handlers in js</h1>
+        <label>username:</label>
+        <input type="text" id="username"> <br> <br>
+        <label>password:</label>
+        <input type="password" id="password"> <br> <br>
+        <button onclick="Event()">Login</button>
+        <p id="result"></p>
+
+        <script>
+            function Event(){
+                var username = document.getElementById("username").value;
+                var password = document.getElementById("password").value;
+
+                if(username == "Ashif" && password == "888"){
+                    document.getElementById("result").innerHTML = "Login succesfully";
+                }else{
+                    document.getElementById("result").innerHTML = "Login failed";
+                }
+            }
+        </script>
+    </body>
+</html>

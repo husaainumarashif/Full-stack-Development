@@ -1,0 +1,139 @@
+ 
+<html>
+<head>
+<title>Travel Registration Form</title>
+
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    background:#ddd;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+}
+
+form{
+    width:100%;
+    max-width:1100px;
+}
+
+fieldset{
+    width:100%;
+    padding:40px;
+    background:#eae6e2;
+    border:3px solid #030202c8;
+    border-radius:20px;
+}
+
+legend{
+    font-size:28px;
+    font-weight:bold;
+    text-align:center;
+}
+
+/* GRID LAYOUT */
+.form-box{
+    display:grid;
+    grid-template-columns: 250px 1fr;
+    gap:20px 30px;
+    margin-top:30px;
+}
+
+/* LABEL */
+label{
+    font-size:16px;
+    font-weight:bold;
+}
+
+/* INPUTS */
+input, select{
+    width:100%;
+    height:40px;
+    font-size:15px;
+    padding:5px 10px;
+    border-radius:6px;
+    border:1px solid #333;
+}
+
+/* RADIO GROUP */
+.gender{
+    display:flex;
+    gap:20px;
+}
+
+/* BUTTON */
+button{
+    grid-column:1 / -1;
+    width:200px;
+    height:45px;
+    margin:auto;
+    font-size:18px;
+    background:#e56e06;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<form>
+<fieldset>
+<legend>Travel Registration Form</legend>
+
+<div class="form-box">
+
+<label>Mode of Transport:</label>
+<select>
+<option>Select</option>
+<option>Car</option>
+<option>Bus</option>
+<option>Train</option>
+<option>Flight</option>
+</select>
+
+<label>From:</label>
+<input type="text">
+
+<label>To:</label>
+<input type="text">
+
+<label>Departure Date:</label>
+<input type="date">
+
+<label>First Name:</label>
+<input type="text">
+
+<label>Last Name:</label>
+<input type="text">
+
+<label>Gender:</label>
+<div class="gender">
+<label><input type="radio" name="g"> Male</label>
+<label><input type="radio" name="g"> Female</label>
+<label><input type="radio" name="g"> Others</label>
+</div>
+
+<label>Age:</label>
+<input type="number">
+
+<label>Phone:</label>
+<input type="number">
+
+<label>Email:</label>
+<input type="email">
+
+<label>Password:</label>
+<input type="password">
+
+<button>Register</button>
+
+</div>
+</fieldset>
+</form>
+
+</body>
+</html>

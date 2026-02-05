@@ -1,0 +1,121 @@
+<html>
+<head>
+    <title>Glowing Digital Clock</title>
+
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: black;
+            font-family: 'Courier New', monospace;
+        }
+
+        .clock-box{
+            padding: 30px 60px;
+            border-radius: 12px;
+            border: 2px solid red;
+            box-shadow: 
+                0 0 10px red,
+                0 0 25px red,
+                0 0 50px red;
+        }
+
+        h2{
+            margin: 0;
+            font-size: 4rem;
+            color: red;
+            text-shadow:
+                0 0 8px red,
+                0 0 16px red,
+                0 0 30px red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="clock-box">
+        <h2 id="clock"></h2>
+    </div>
+
+    <script>
+        function Time(){
+            let now = new Date();
+            let hours = now.getHours();
+            let min = now.getMinutes();
+            let sec = now.getSeconds();
+
+            if(hours < 10) hours = "0" + hours;
+            if(min < 10) min = "0" + min;
+            if(sec < 10) sec = "0" + sec;
+
+            document.getElementById("clock").textContent =
+                hours + ":" + min + ":" + sec;
+        }
+
+        Time();
+        setInterval(Time, 1000);
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+<!-- 
+<html>
+    <head>
+        <title>Digital Clock</title>
+        <style>
+            h2{
+                color: green;
+                font-family: monospace;
+                font-size: 4em;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Digtal Clock</h1>
+
+    
+        <h2 id="clock"></h2>
+        <script>
+            function Time(){
+                let now = new Date();
+                let hours = now.getHours();
+                let min = now.getMinutes();
+                let sec = now.getSeconds();
+
+                if(hours < 10){
+                    hours = "0" + hours;
+                }
+                if(min < 10){
+                    min = "0" + min;
+                }
+                if(sec < 10){
+                    sec = "0" + sec;
+                }
+
+                let digital = hours + ":" + min + ":" + sec;
+                document.getElementById('clock').textContent = digital;
+            }
+            Time();
+            setInterval(Time,1000);
+
+        </script>
+    </body>
+</html>  -->
+
+
+

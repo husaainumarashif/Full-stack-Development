@@ -1,0 +1,103 @@
+<html>
+<head>
+    <title>Food Cafe Landing Page</title>
+    <style>
+    
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        
+        header {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 40px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        .nav-links a:hover {
+            color: #ff9800;
+        }
+
+        
+        .main-section {
+            background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        
+        .content-box {
+            background-color: rgba(0, 0, 0, 0.7); 
+            color: white;
+            padding: 50px 80px;
+            text-align: center;
+            border-radius: 15px; 
+            width: 400px;
+        }
+
+        .content-box h1 {
+            font-size: 32px;
+            margin: 0 0 10px 0;
+        }
+
+        .content-box p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        
+        .order-btn {
+            background-color: #ff9800;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .order-btn:hover {
+            background-color: #e68a00;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2 style="margin:0;">Food Cafe</h2>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">Contact</a>
+        </div>
+    </header>
+
+    <section class="main-section">
+        <div class="content-box">
+            <h1>Welcome to Food Cafe</h1>
+            <p>Fresh food & tasty coffee</p>
+            <button class="order-btn">Order Now</button>
+        </div>
+    </section>
+
+</body>
+</html>

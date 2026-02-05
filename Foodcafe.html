@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Cafe Landing Page</title>
+    <style>
+        /* General Setup */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: sans-serif;
+            overflow: hidden; /* Keeps it on one single page */
+        }
+
+        /* 1. Navbar - Black background with text on left/right */
+        header {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 60px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #ff9800;
+        }
+
+        /* 2. Background Image Section */
+        .hero {
+            /* This image has the two plates on the side like your screenshot */
+            background-image: url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            height: 92vh; /* Adjusts to fill the screen */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 3. The Dark Box in the Middle */
+        .box {
+            background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent black */
+            color: white;
+            padding: 40px 60px;
+            text-align: center;
+            border-radius: 15px;
+            max-width: 450px;
+        }
+
+        .box h2 {
+            font-size: 36px;
+            margin: 0 0 10px 0;
+        }
+
+        .box p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        /* 4. The Orange Button */
+        .btn {
+            background-color: #ff9800;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #e68a00;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Food Cafe</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="box">
+            <h2>Welcome to Food Cafe</h2>
+            <p>Fresh food & tasty coffee</p>
+            <button class="btn">Order Now</button>
+        </div>
+    </div>
+
+</body>
+</html>

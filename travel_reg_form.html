@@ -1,0 +1,173 @@
+<HTML>
+    <head>
+        <title>Travel Registration Form</title>
+        <style>
+            legend {
+                text-align: center;
+                font-size: 25px;
+                font-weight: bold;
+            }
+            form {
+                width: 900px;
+                margin: auto;
+                padding: 100px;
+            }
+            fieldset {
+                background-color: rgb(234, 230, 226);
+                border: 2px solid rgb(6, 6, 6);
+                border-radius: 20px; 
+                width: 900px;
+                padding: 20px;
+            }
+            input {
+                height: 25px;
+                font-size: 13px;
+                border: none;
+                border-radius: 5px;
+                background-color: rgb(172, 179, 157);
+                padding: 5px;
+            }
+            .l1 {
+                margin-left: 215px;
+            }
+            .l1, .i1 {
+                margin-bottom: 10px;
+                width: 200px;
+            }
+            .l2 {
+                margin-left: 215px;
+            }
+            .l2, .i2 {
+                margin-bottom: 10px;
+                width: 365px;
+            }
+            .l3 {
+                margin-left: 215px;
+            }
+            .i3 {
+                margin-left: 26px;
+                width: 365px;
+            }
+            .l3, .i3 {
+                margin-bottom: 10px;
+            }
+            .l4 {
+                margin-left: 215px;
+            }
+            .i4 {
+                margin-left: 28px;
+                width: 365px;
+            }
+            .l4, .i4 {
+                margin-bottom: 10px;
+            }
+            .l5 {
+                margin-left: 215px;
+            }
+            .i5 {
+                margin-right: 10px;
+                width: 15px;
+            }
+            .l5, .i5 {
+                margin-bottom: 10px;
+            }
+            .l6 {
+                margin-left: 215px;
+            }
+            .i6 {
+                margin-left: 70px;
+                width: 365px;
+            }
+            .l6, .i6 {
+                margin-bottom: 10px;
+            }
+            .l7 {
+                margin-left: 215px;
+            }
+            .i7 {
+                width: 365px;
+            }
+            .l7, .i7 {
+                margin-bottom: 10px;
+            }
+            .l8 {
+                margin-left: 215px;
+            }
+            .i8 {
+                margin-left: 58px;
+                width: 365px;
+            }
+            .l8, .i8 {
+                margin-bottom: 10px;
+            }
+            .l9 {
+                margin-left: 215px;
+            }
+            .i9 {
+                margin-left: 35px;
+                width: 365px;
+            }
+            .l9, .i9 {
+                margin-bottom: 10px;
+            }
+             button {
+                background-color: rgb(223, 110, 11);
+                margin-left:410px;
+                width: 100px;
+                height: 30px;
+                border: none;
+                border-radius: 5px;
+            }
+            select {
+                margin-left: 310px;
+                width: 280px;
+                height: 30px;
+                background-color: rgb(234, 49, 49);
+                border: none;
+                border-radius: 5px;
+            }
+            
+
+
+        </style>
+    </head>
+    <body>
+        <form>
+            <fieldset>
+                <legend><b>Travel Registration Form</b></legend>
+                <select>
+                    <option>MODE OF TRANSPORTATION</option>
+                    <option>Car</option>
+                    <option>Bus</option>
+                    <option>Train</option>
+                    <option>Flight</option>
+                    <option>Ship</option>
+                </select><br><br>
+                <label class="l1">From:</label>
+                <input class="i1"type="text" placeholder="Enter your departure city here" required>
+                <label>To:</label>
+                <input class="i1" type="text" placeholder="Enter your destination city here" required><br>
+                <label class="l2">Departure Date:</label>
+                <input class="i2" type="date" required><br>
+                <label class="l3">First Name:</label>
+                <input class="i3" type="text" required><br>
+                <label class="l4">Last Name:</label>
+                <input class="i4" type="text"><br>
+                <label class="l5">Gender:</label>
+                Male<input class="i5" type="radio" name="gender" value="Male" required>
+                Female<input type="radio" name="gender" value="Female" required>
+                Others<input type="radio" name="gender" value="Others" required><br>
+                <label class="l6">Age:</label>
+                <input class="i6" type="number" required><br>
+                <label class="l7">Phone Number:</label>
+                <input class="i7" type="number" required><br>
+                <label class="l8">Email:</label>
+                <input class="i8" type="email" required><br>
+                <label class="l9">Password:</label>
+                <input class="i9" type="password" required><br><br>
+                <button>Register</button>
+            </fieldset>
+        </form>
+
+    </body>
+</HTML>
