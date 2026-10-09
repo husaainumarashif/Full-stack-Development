@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a2b">
+  <title>SmartFly AI — Find a better fare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#flights" data-page-link="flights" aria-label="SmartFly AI flights"><span class="brand-mark">✳</span><strong class="brand-name">SmartFly <span class="brand-ai">AI</span></strong></a>
+    <nav aria-label="Main navigation"><a class="nav-active" href="#flights" data-page-link="flights" aria-current="page">Flights</a><a href="#stays" data-page-link="stays">Stays</a><a href="#how-it-works" data-page-link="how-it-works">How it works</a></nav>
+    <div class="topbar-right">
+      <a class="help-link" href="#flights" data-page-link="flights">✦ <span>Smart search</span></a>
+      <a class="login-top-btn" href="login.html" id="topbar-login-link">✦ Sign in</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="search" data-main-page="flights">
+      <div class="hero-copy">
+        <div class="eyebrow">YOUR NEXT TRIP, FOR LESS</div>
+        <h1>Find the fare<br>that <span>takes you further.</span></h1>
+        <p>Compare SmartFly AI prices across popular airlines.</p>
+      </div>
+      <form class="search-card" id="flight-form">
+        <div class="trip-tabs" role="group" aria-label="Trip type"><button class="trip-tab selected" type="button" data-trip="round">Round trip</button><button class="trip-tab" type="button" data-trip="oneway">One way</button></div>
+        <div class="fields">
+          <label class="field"><span>FROM</span><div class="input-wrap"><span class="field-icon">↗</span><input id="origin" list="flight-locations" value="Delhi" autocomplete="off" placeholder="City or airport" required><small id="origin-code">DEL</small></div></label>
+          <button class="swap" id="swap" type="button" aria-label="Swap origin and destination">⇄</button>
+          <label class="field"><span>TO</span><div class="input-wrap"><span class="field-icon">↘</span><input id="destination" list="flight-locations" value="Mumbai" autocomplete="off" placeholder="City or airport" required><small id="destination-code">BOM</small></div></label>
+          <label class="field date-field"><span>DEPARTURE</span><div class="input-wrap"><span class="field-icon">▦</span><input id="depart" type="date" required></div></label>
+          <label class="field date-field" id="return-field"><span>RETURN</span><div class="input-wrap"><span class="field-icon">▦</span><input id="return" type="date"></div></label>
+          <label class="field travelers-field"><span>TRAVELERS</span><div class="input-wrap"><span class="field-icon">♙</span><select id="travelers"><option value="1">1 traveler</option><option value="2">2 travelers</option><option value="3">3 travelers</option><option value="4">4 travelers</option><option value="5">5 travelers</option><option value="6">6 travelers</option></select></div></label><label class="field cabin-field"><span>CABIN CLASS</span><div class="input-wrap"><span class="field-icon">✦</span><select id="cabin"><option value="economy">Economy</option><option value="premium">Premium economy</option><option value="business">Business</option><option value="first">First class</option></select></div></label>          
+                                                                                                  </div>
+        <div class="search-extras"><label><input id="nearby-airports" type="checkbox"> Include nearby airports</label><label><input id="flexible-dates" type="checkbox"> Flexible dates ±3 days</label></div><div class="form-bottom"><span class="secure-note"><span>✓</span> Location suggestions include state and country</span><button class="search-button" type="submit"><span>⌕</span> Compare prices <b>→</b></button></div>
+        <datalist id="flight-locations">
+          <option value="Delhi" label="Delhi, Delhi · India"></option><option value="Mumbai" label="Maharashtra · India"></option><option value="Visakhapatnam" label="Andhra Pradesh · India"></option><option value="Itanagar" label="Arunachal Pradesh · India"></option><option value="Guwahati" label="Assam · India"></option><option value="Patna" label="Bihar · India"></option><option value="Raipur" label="Chhattisgarh · India"></option><option value="Panaji" label="Goa · India"></option><option value="Ahmedabad" label="Gujarat · India"></option><option value="Chandigarh" label="Haryana / Punjab · India"></option><option value="Shimla" label="Himachal Pradesh · India"></option><option value="Ranchi" label="Jharkhand · India"></option><option value="Bengaluru" label="Karnataka · India"></option><option value="Kochi" label="Kerala · India"></option><option value="Bhopal" label="Madhya Pradesh · India"></option><option value="Imphal" label="Manipur · India"></option><option value="Shillong" label="Meghalaya · India"></option><option value="Aizawl" label="Mizoram · India"></option><option value="Kohima" label="Nagaland · India"></option><option value="Bhubaneswar" label="Odisha · India"></option><option value="Jaipur" label="Rajasthan · India"></option><option value="Gangtok" label="Sikkim · India"></option><option value="Chennai" label="Tamil Nadu · India"></option><option value="Hyderabad" label="Telangana · India"></option><option value="Agartala" label="Tripura · India"></option><option value="Lucknow" label="Uttar Pradesh · India"></option><option value="Dehradun" label="Uttarakhand · India"></option><option value="Kolkata" label="West Bengal · India"></option><option value="Port Blair" label="Andaman and Nicobar Islands · India"></option><option value="Daman" label="Dadra and Nagar Haveli and Daman and Diu · India"></option><option value="Srinagar" label="Jammu and Kashmir · India"></option><option value="Leh" label="Ladakh · India"></option><option value="Kavaratti" label="Lakshadweep · India"></option><option value="Puducherry" label="Puducherry · India"></option>
+          <option value="Amritsar" label="Punjab · India"></option><option value="Jammu" label="Jammu and Kashmir · India"></option><option value="Varanasi" label="Uttar Pradesh · India"></option><option value="Ayodhya" label="Uttar Pradesh · India"></option><option value="Prayagraj" label="Uttar Pradesh · India"></option><option value="Agra" label="Uttar Pradesh · India"></option><option value="Gaya" label="Bihar · India"></option><option value="Darbhanga" label="Bihar · India"></option><option value="Bagdogra" label="West Bengal · India"></option><option value="Dibrugarh" label="Assam · India"></option><option value="Silchar" label="Assam · India"></option><option value="Dimapur" label="Nagaland · India"></option><option value="Lilabari" label="Assam · India"></option><option value="Jodhpur" label="Rajasthan · India"></option><option value="Udaipur" label="Rajasthan · India"></option><option value="Jaisalmer" label="Rajasthan · India"></option><option value="Bikaner" label="Rajasthan · India"></option><option value="Indore" label="Madhya Pradesh · India"></option><option value="Jabalpur" label="Madhya Pradesh · India"></option><option value="Gwalior" label="Madhya Pradesh · India"></option><option value="Nagpur" label="Maharashtra · India"></option><option value="Nashik" label="Maharashtra · India"></option><option value="Aurangabad" label="Maharashtra · India"></option><option value="Surat" label="Gujarat · India"></option><option value="Rajkot" label="Gujarat · India"></option><option value="Mangaluru" label="Karnataka · India"></option><option value="Hubballi" label="Karnataka · India"></option><option value="Kannur" label="Kerala · India"></option><option value="Kozhikode" label="Kerala · India"></option><option value="Coimbatore" label="Tamil Nadu · India"></option><option value="Madurai" label="Tamil Nadu · India"></option><option value="Tiruchirappalli" label="Tamil Nadu · India"></option><option value="Vijayawada" label="Andhra Pradesh · India"></option><option value="Tirupati" label="Andhra Pradesh · India"></option><option value="Rajahmundry" label="Andhra Pradesh · India"></option><option value="Mopa" label="Goa · India"></option><option value="Dabolim" label="Goa · India"></option>
+          <option value="New York" label="United States"></option><option value="London" label="United Kingdom"></option><option value="Toronto" label="Canada"></option><option value="Sydney" label="Australia"></option><option value="Auckland" label="New Zealand"></option><option value="Dubai" label="United Arab Emirates"></option><option value="Singapore" label="Singapore"></option><option value="Paris" label="France"></option><option value="Berlin" label="Germany"></option><option value="Rome" label="Italy"></option><option value="Madrid" label="Spain"></option><option value="Amsterdam" label="Netherlands"></option><option value="Zurich" label="Switzerland"></option><option value="Tokyo" label="Japan"></option><option value="Seoul" label="South Korea"></option><option value="Bangkok" label="Thailand"></option><option value="Kuala Lumpur" label="Malaysia"></option><option value="Jakarta" label="Indonesia"></option><option value="Manila" label="Philippines"></option><option value="Colombo" label="Sri Lanka"></option><option value="Kathmandu" label="Nepal"></option><option value="Dhaka" label="Bangladesh"></option><option value="Karachi" label="Pakistan"></option><option value="Doha" label="Qatar"></option><option value="Riyadh" label="Saudi Arabia"></option><option value="Istanbul" label="Türkiye"></option><option value="Cairo" label="Egypt"></option><option value="Nairobi" label="Kenya"></option><option value="Johannesburg" label="South Africa"></option><option value="Sao Paulo" label="Brazil"></option><option value="Mexico City" label="Mexico"></option><option value="Buenos Aires" label="Argentina"></option>
+        </datalist>
+      </form>
+      <p class="flight-search-status" id="flight-search-status" aria-live="polite"></p>
+    </section>
+
+      <section class="results-section" id="results" aria-live="polite">
+      <div class="results-heading"><div><div class="eyebrow dark-eyebrow">YOUR OPTIONS</div><h2 id="results-title">SmartFly AI fares from Delhi to Mumbai</h2><p id="results-subtitle">Illustrative prices for comparison; lowest example fare first.</p></div><div class="result-actions"><label class="sort-box"><span>Sort by</span><select id="sort"><option value="price">Lowest price</option><option value="duration">Shortest duration</option></select></label></div></div>
+      <div class="notice" id="flight-notice"><span class="notice-icon">i</span><span id="flight-notice-copy"><b>SmartFly AI price preview</b> — </span><button id="dismiss-notice" aria-label="Dismiss">×</button></div>
+      <div class="filter-bar" aria-label="Filter flights"><strong>Filter by</strong><label>Stops <select id="stops-filter"><option value="all">Any number</option><option value="Nonstop">Nonstop</option><option value="1 stop">1 stop</option><option value="2+ stops">2+ stops</option></select></label><label>Airline <select id="airline-filter"><option value="all">All airlines</option></select></label><button id="clear-filters" type="button">Clear filters</button><span id="result-count" aria-live="polite"></span></div>
+<section class="match-panel" aria-labelledby="match-title">
+        <div class="match-copy"><span class="match-icon">✦</span><div><h3 id="match-title">Find your best-fit flight</h3><p id="match-summary">The lowest illustrative airline price will be highlighted after search.</p></div></div>
+        <div class="match-controls" role="group" aria-label="Choose your flight priority">
+          <button type="button" class="match-option active" data-priority="price">✦ Lowest price</button>
+          <button type="button" class="match-option" data-priority="time">◷ Less travel time</button>
+          <button type="button" class="match-option" data-priority="stops">↗ Fewer stops</button>
+        </div>
+      </section>
+      <div id="airline-price-comparison" class="airline-price-comparison" hidden aria-live="polite"></div>
+      <div class="result-list" id="result-list"></div>
+      <section class="hotel-discovery" aria-labelledby="hotel-title">
+        <div class="hotel-heading"><div><div class="eyebrow dark-eyebrow">STAY WITH CONFIDENCE</div><h3 id="hotel-title">Choose a stay that fits your trip</h3><p>Compare the full stay cost, location and booking terms together.</p></div><span class="hotel-provider-label"><i></i> Search Amadeus hotel offers</span></div>
+        <form class="hotel-search-form" id="hotel-search-form"><label class="hotel-destination-field"><span>DESTINATION</span><input id="hotel-destination" list="flight-locations" value="Mumbai" placeholder="City or hotel name" required></label><label><span>INDIAN STATE</span><select id="hotel-state" required><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chhattisgarh</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option><option selected>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option></select></label><label><span>CHECK-IN</span><input id="hotel-checkin" type="date" required></label><label><span>CHECK-OUT</span><input id="hotel-checkout" type="date" required></label><label><span>ADULTS</span><select id="hotel-adults"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label><label><span>ROOMS</span><select id="hotel-rooms"><option>1</option><option>2</option><option>3</option><option>4</option></select></label><button type="submit">Search Amadeus offers</button><button type="button" class="hotel-demo-button" id="hotel-demo-preview">Show SmartFly AI hotels</button></form><p class="hotel-api-status" id="hotel-api-status" aria-live="polite">Hotel search uses Amadeus offers. Use “Show SmartFly AI hotels” for clearly labeled fictional SmartFly AI properties.</p><div class="hotel-tools"><div class="hotel-pills" role="group" aria-label="Hotel recommendation priority"><button class="hotel-priority active" data-hotel-priority="value">Best value</button><button class="hotel-priority" data-hotel-priority="review">Top rated</button><button class="hotel-priority" data-hotel-priority="location">Best location</button></div><div class="hotel-filters"><label>Stay needs <select id="hotel-filter"><option value="all">All stays</option><option value="free">Free cancellation</option><option value="breakfast">Breakfast included</option></select></label><label>Max total <select id="hotel-budget-filter"><option value="all">Any budget</option><option value="50000">₹50,000</option><option value="75000">₹75,000</option><option value="100000">₹1,00,000</option></select></label></div></div>
+        <div class="hotel-layout"><div class="hotel-list" id="hotel-list" aria-live="polite"></div><aside class="hotel-map" aria-label="Provider hotel locations" hidden></aside></div>
+        
+      </section>
+      <section class="trip-budget" aria-labelledby="budget-title"><div><div class="eyebrow dark-eyebrow">PLAN THE WHOLE TRIP</div><h3 id="budget-title">Flight + stay estimate</h3><p id="trip-budget-copy">Search SmartFly AI flight prices and a hotel for an illustrative trip estimate.</p></div><div class="budget-total" id="trip-total"></div></section><section class="price-history" aria-labelledby="history-title"><div><h3 id="history-title">Illustrative three-month price guide</h3><p id="price-outlook-copy">Example price points for three departure windows. These are generated examples, not real fare predictions.</p><p id="history-copy">Sample fare points are generated locally and are not market data.</p></div><div id="history-chart" class="history-chart" aria-label="Illustrative price examples"></div></section>
+      
+      <div class="results-foot"><span>Illustrative SmartFly AI prices only. No live fare search or booking is connected.</span><span class="updated"><i></i> SmartFly AI price examples</span></div>
+    </section>
+
+    <section class="why" id="how-it-works"><div class="why-intro"><div class="eyebrow dark-eyebrow">SMARTFLY AI PRICE PREVIEW</div><h2>Compare options.<br><span>Plan your route.</span></h2></div><div class="benefit"><div class="benefit-icon violet">⌕</div><h3>Compare airlines</h3><p>View illustrative Air India, IndiGo, and other airline prices together.</p></div><div class="benefit"><div class="benefit-icon mint">↘</div><h3>Find the lowest example</h3><p>Prices sort from lowest to highest, with the lowest preview highlighted.</p></div><div class="benefit"><div class="benefit-icon peach">↗</div><h3>Review the preview</h3><p>Check the example schedule and estimated fare. These flights are not live or bookable.</p></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">✳</span><strong class="brand-name">SmartFly <span class="brand-ai">AI</span></strong></a><span>Fly smarter. Go further.</span><span class="footer-copyright">© SmartFly AI Ltd 2026</span></footer>
+  <dialog id="passenger-details-modal" class="passenger-details-modal">
+    <button type="button" id="passenger-close" class="demo-book-close" aria-label="Close">×</button>
+    <p class="eyebrow dark-eyebrow">PASSENGER DETAILS</p>
+    <h2 id="passenger-form-title">Passenger details</h2>
+    <p id="passenger-trip-summary" class="demo-book-note"></p>
+    <div id="passenger-total-box" class="passenger-total-box"></div>
+    <div id="welcome-offer-box" class="welcome-offer-box">
+      <div class="welcome-offer-copy">
+        <span>Welcome offer</span>
+        <strong>10% off on your first booking</strong>
+      </div>
+      <button type="button" id="welcome-apply-button" class="secondary-button">Apply</button>
+    </div>
+    <div id="welcome-offer-applied" class="welcome-offer-success" hidden>
+      <span id="welcome-offer-message"></span>
+      <button type="button" id="welcome-remove-button" class="welcome-remove-button">Remove</button>
+    </div>
+    <form id="passenger-form" class="passenger-form">
+      <div id="passenger-traveler-list" class="traveler-details-list"></div>
+      <div class="passenger-grid">
+        <label>
+          <span>Booking contact email</span>
+          <input id="passenger-email" type="email" placeholder="name@email.com" required>
+        </label>
+        <label>
+          <span>Booking contact phone</span>
+          <input id="passenger-phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit phone number" title="Enter exactly 10 digits" required>
+        </label>
+        <label>
+          <span>Travelers</span>
+          <select id="passenger-travelers">
+            <option value="1">1 traveler</option>
+            <option value="2">2 travelers</option>
+            <option value="3">3 travelers</option>
+            <option value="4">4 travelers</option>
+            <option value="5">5 travelers</option>
+            <option value="6">6 travelers</option>
+          </select>
+        </label>
+      </div>
+      <p class="passenger-contact-note">Enter the full name for every traveler. Contact details are for the booking.</p>
+      <div class="passenger-actions">
+        <button type="button" id="passenger-back" class="secondary-button">Back</button>
+        <button type="submit" class="book-button">Continue to review</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="demo-booking-modal" class="demo-booking-modal">
+    <button type="button" id="demo-book-cancel" class="demo-book-close" aria-label="Close">×</button>
+    <p class="eyebrow dark-eyebrow">SMARTFLY BOOKING PREVIEW</p>
+    <h2 id="demo-booking-title">Review SmartFly AI booking</h2>
+    <p id="demo-booking-summary"></p>
+    <p id="demo-booking-result" aria-live="polite"></p>
+    <button type="button" id="demo-book-confirm" class="book-button" data-requires-auth="true">Proceed to payment</button>
+  </dialog>
+
+  <dialog id="payment-modal" class="payment-modal">
+    <button type="button" id="payment-close" class="demo-book-close" aria-label="Close">×</button>
+    <p class="eyebrow dark-eyebrow">PAYMENT</p>
+    <h2>Choose payment method</h2>
+    <div class="payment-methods">
+      <button type="button" class="payment-option selected" data-payment-method="gpay"><img class="payment-brand-icon gpay-icon" src="https://cdn.simpleicons.org/googlepay/4285F4" alt=""> <span>Google Pay</span></button>
+      <button type="button" class="payment-option" data-payment-method="phonepe"><img class="payment-brand-icon phonepe-icon" src="https://cdn.simpleicons.org/phonepe/5F259F" alt=""> <span>PhonePe</span></button>
+      <button type="button" class="payment-option" data-payment-method="paytm"><img class="payment-brand-icon paytm-icon" src="https://cdn.simpleicons.org/paytm/00BAF2" alt=""> <span>Paytm</span></button>
+      <button type="button" class="payment-option" data-payment-method="upi">UPI ID</button>
+      <button type="button" class="payment-option" data-payment-method="bank">🏦 Bank</button>
+    </div>
+    <div id="payment-method-form" class="payment-form-body"></div>
+    <div id="payment-status" class="payment-status" aria-live="polite"></div>
+    <button type="button" id="verify-payment" class="book-button">Verify payment</button>
+  </dialog>
+
+  <dialog id="ticket-modal" class="ticket-modal">
+    <div style="display:flex;justify-content:center;margin-bottom:12px;">
+      <div style="display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:8px 14px;border:1px solid #dfeef0;border-radius:12px;background:#f4fbf9;box-shadow:0 8px 20px #dbece8;">
+        <span class="brand-mark" style="display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:linear-gradient(145deg,#11a4a0,#087078);color:#fff;font-size:19px;box-shadow:0 5px 14px #0b85804a;">✳</span>
+        <strong class="brand-name" style="font-size:18px;font-weight:800;letter-spacing:-.8px;color:#17333c;">SmartFly <span style="color:#0b8883;">AI</span></strong>
+      </div>
+    </div>
+    <p class="eyebrow dark-eyebrow">BOOKING CONFIRMED</p>
+    <h2>Your ticket has been booked</h2>
+    <div class="ticket-card">
+      <div class="ticket-row">
+        <span class="ticket-label">Booking reference</span>
+        <strong id="ticket-reference"></strong>
+      </div>
+      <div class="ticket-row">
+        <span class="ticket-label">Passenger</span>
+        <strong id="ticket-passenger"></strong>
+      </div>
+      <div class="ticket-row" id="ticket-flight-row">
+        <span class="ticket-label">Flight</span>
+        <strong id="ticket-flight"></strong>
+      </div>
+      <div class="ticket-row" id="ticket-hotel-row">
+        <span class="ticket-label">Hotel</span>
+        <strong id="ticket-hotel"></strong>
+      </div>
+      <div class="ticket-row">
+        <span class="ticket-label">Travel dates</span>
+        <strong id="ticket-dates"></strong>
+      </div>
+      <div class="ticket-row">
+        <span class="ticket-label">Payment method</span>
+        <strong id="ticket-payment"></strong>
+      </div>
+      <div class="ticket-row total-row">
+        <span class="ticket-label">Total paid</span>
+        <strong id="ticket-total"></strong>
+      </div>
+    </div>
+    <div class="ticket-actions">
+      <button type="button" id="download-ticket" class="book-button">Download ticket</button>
+      <button type="button" id="close-ticket" class="secondary-button">Close</button>
+    </div>
+  </dialog>
+
+  <div id="toast-notice" class="toast-notice" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
